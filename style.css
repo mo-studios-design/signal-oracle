@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  background: #f7f3ef;
+  color: #1f1f1f;
+  font-family: serif;
+}
+
+.container {
+  min-height: 100vh;
+  text-align: center;
+  padding-top: 120px;
+}
+
+.small-title {
+  font-size: 12px;
+  letter-spacing: 5px;
+  color: #999;
+}
+
+h1 {
+  font-size: 70px;
+  font-weight: 300;
+  letter-spacing: 3px;
+  margin: 20px 0;
+}
+
+.intro {
+  color: #888;
+  margin-bottom: 45px;
+}
+
+button {
+  padding: 18px 60px;
+  border: 1px solid #d2c7bf;
+  background: rgba(255,255,255,0.5);
+  font-size: 16px;
+  letter-spacing: 2px;
+  color: #5d4747;
+}
+
+.result-card {
+  margin: 60px auto 0;
+  width: 520px;
+  max-width: 85%;
+  padding: 45px 35px;
+  border: 1px solid #e4d9d0;
+  background: rgba(255,255,255,0.45);
+}
+
+#category {
+  color: #999;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+#signTitle {
+  font-size: 36px;
+  font-weight: 300;
+}
+
+#message {
+  font-size: 24px;
+  line-height: 2;
+}
+
+#advice {
+  color: #888;
+  line-height: 1.8;
+}
+
+.hidden {
+  display: none;
+}
